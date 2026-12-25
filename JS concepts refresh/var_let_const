@@ -1,0 +1,57 @@
+// var a=10;
+// {
+//     var a=20;
+// } console.log(a);
+
+// let b=40;
+// {
+//     let b=30;
+// }
+// console.log(b);
+
+//redeclaring
+// var a=60;
+// var a=100;
+// console.log(a);
+// let b = 100;
+// let b = 200;
+// console.log(b);
+// const c = 10;
+// const c = 20;
+// console.log(c);
+
+//hoisting
+// console.log(a);
+// var a=10;
+// console.log(b);
+// let b = 20;
+
+//var shadowing
+
+// let a = 10;
+
+// {
+//     let a = 20;
+//     console.log(a);
+// }
+
+// console.log(a);
+//20 10
+// var a = 10;
+
+// {
+//     var a = 20;
+//     console.log(a);
+// }
+
+// console.log(a);
+//20 20
+// let a = 10;
+
+// {
+//     var a = 20;
+//     console.log(a);
+// }
+
+// console.log(a); 
+//syntax error 
