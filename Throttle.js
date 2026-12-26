@@ -1,22 +1,16 @@
-function throttle(func, wait=0)
+function throttle(fn, limit)
 {
-    let shouldThreshold=false;
-    return function(...args)
+let last =0;
+return (...args)=>{
+    const now= Date.now();
+    if(now-last>=limit)
     {
-        if(shouldThreshold)
-            return;
-        shouldThreshold=true;
-        setTimeout(()=>{
-            shouldThreshold=false;
-        }, wait);
-        func.apply(this, args)
+        last=now;
+        fn(...args);
     }
 }
-
-function logMessage(message) {
-    console.log("Message:", message, "at", new Date().toLocaleTimeString());
-  }
-
-  const throttledLogMessage = throttle(logMessage, 2000);
-
-  throttledLogMessage("Call 1"); 
+}
+const log=throttle(console.log, 1000);
+log("A");
+log("B");
+setTimeout(()=>log("C"), 1100);
