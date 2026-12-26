@@ -1,6 +1,12 @@
 import { useState } from 'react'
 import './App.css'
 import Accordian from "./Components/Accordian.jsx"
+import ContentTabs from './Components/ContentTabs.jsx'
+const tabs=[
+  {id:"overview",label:"Overview",content:"This is the overview content."},
+  {id:"features",label:"Features",content:"This is the features content."},
+  {id:"pricing",label:"Pricing",content:"This is the pricing content."}
+]
 const questions=[
   {
     id: 1,
@@ -23,6 +29,7 @@ function App() {
   return (
     <>
       <Accordian items={questions}/>
+      <ContentTabs items={tabs}/>
     </>
   )
 }
